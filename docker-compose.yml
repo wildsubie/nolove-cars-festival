@@ -1,0 +1,19 @@
+services:
+  web:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_OPTIONS: --experimental-sqlite
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-voltaje-demo}
+      SESSION_SECRET: ${SESSION_SECRET:-voltaje-dev-session-secret}
+      NEXT_PUBLIC_BASE_URL: ${NEXT_PUBLIC_BASE_URL:-http://localhost:3000}
+      STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY:-}
+      STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET:-}
+      RESEND_API_KEY: ${RESEND_API_KEY:-}
+      EMAIL_FROM: ${EMAIL_FROM:-NO LOVE Cars Festival <hola@nolove.example>}
+    volumes:
+      - voltaje-data:/app/data
+
+volumes:
+  voltaje-data:

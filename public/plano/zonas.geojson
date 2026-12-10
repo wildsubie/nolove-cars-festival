@@ -1,0 +1,1093 @@
+{
+ "type": "FeatureCollection",
+ "name": "NO LOVE Cars Festival · zonas del recinto (ilustrativo)",
+ "bbox": [
+  1.7165,
+  42.5372,
+  1.7245,
+  42.5418
+ ],
+ "properties": {
+  "aviso": "Plano ilustrativo · demo. Zonas ficticias situadas sobre la geografía real de Circuit Andorra - Pas de la Casa.",
+  "imagery": "Imagery © Esri, Maxar, Earthstar Geographics",
+  "osm": "Datos © OpenStreetMap contributors (ODbL)",
+  "center": [
+   1.7208,
+   42.5389
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "circuito",
+    "name": "Circuito · Track Day",
+    "type": "circuito",
+    "color": "#22d3ee",
+    "description": "Trazado asfaltado de 945 m y 7 curvas. Tandas de Track Day (Rookie, Medio y Pro) y exhibiciones. Dato real del circuito; ver README.",
+    "icon": "pista"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1.7199033,
+       42.5388706
+      ],
+      [
+       1.719621,
+       42.5387007
+      ],
+      [
+       1.7193622,
+       42.5384095
+      ],
+      [
+       1.7193152,
+       42.5382205
+      ],
+      [
+       1.7194281,
+       42.5378964
+      ],
+      [
+       1.7196445,
+       42.5377421
+      ],
+      [
+       1.7200115,
+       42.5376104
+      ],
+      [
+       1.7203385,
+       42.5376208
+      ],
+      [
+       1.7206091,
+       42.5376728
+      ],
+      [
+       1.7206528,
+       42.5378074
+      ],
+      [
+       1.7206439,
+       42.53788
+      ],
+      [
+       1.7209142,
+       42.5379384
+      ],
+      [
+       1.7210984,
+       42.5380143
+      ],
+      [
+       1.7213454,
+       42.538224
+      ],
+      [
+       1.7221406,
+       42.5389174
+      ],
+      [
+       1.7226863,
+       42.5393524
+      ],
+      [
+       1.7221994,
+       42.5397858
+      ],
+      [
+       1.7216748,
+       42.539498
+      ],
+      [
+       1.7210349,
+       42.5392779
+      ],
+      [
+       1.7199033,
+       42.5388706
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pit",
+    "name": "Pit lane · Boxes · Briefing",
+    "type": "trackday",
+    "color": "#22d3ee",
+    "description": "Salida a pista, boxes para vehículos, taller, control de carrera y sala de briefing obligatorio de pilotos.",
+    "icon": "pit"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1.7201333,
+       42.5384353
+      ],
+      [
+       1.7208333,
+       42.5385089
+      ],
+      [
+       1.72095,
+       42.538116
+      ],
+      [
+       1.7207,
+       42.5377476
+      ],
+      [
+       1.7201667,
+       42.5377476
+      ],
+      [
+       1.7200667,
+       42.538116
+      ],
+      [
+       1.7201333,
+       42.5384353
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "paddock",
+    "name": "Paddock Track Day",
+    "type": "trackday",
+    "color": "#22d3ee",
+    "description": "Plataforma de pilotos de Track Day: aparcamiento de remolques y coches de pista, carpas de equipos, verificaciones técnicas y asistencia.",
+    "icon": "paddock"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1.7229333,
+       42.5403264
+      ],
+      [
+       1.7234667,
+       42.5403019
+      ],
+      [
+       1.7234667,
+       42.5400317
+      ],
+      [
+       1.7233667,
+       42.5397861
+      ],
+      [
+       1.7231333,
+       42.5395896
+      ],
+      [
+       1.7229333,
+       42.5395036
+      ],
+      [
+       1.7226,
+       42.53943
+      ],
+      [
+       1.7224667,
+       42.5396387
+      ],
+      [
+       1.7225,
+       42.5398352
+      ],
+      [
+       1.7227333,
+       42.5399335
+      ],
+      [
+       1.7229,
+       42.5401054
+      ],
+      [
+       1.7229333,
+       42.5403264
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "expo",
+    "name": "EXPO · Coches de exposición",
+    "type": "expo",
+    "color": "#e0457b",
+    "description": "Parking superior a la derecha del circuito visto desde la carretera. Exposición de coches seleccionados, con zona de jueces e iluminación nocturna.",
+    "icon": "coche"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1.7182867,
+       42.5409502
+      ],
+      [
+       1.7184933,
+       42.5410534
+      ],
+      [
+       1.71859,
+       42.5409159
+      ],
+      [
+       1.7187033,
+       42.5407267
+      ],
+      [
+       1.71882,
+       42.5405352
+      ],
+      [
+       1.7188833,
+       42.5403878
+      ],
+      [
+       1.7188333,
+       42.5403019
+      ],
+      [
+       1.7187133,
+       42.5402871
+      ],
+      [
+       1.7186,
+       42.5403141
+      ],
+      [
+       1.71848,
+       42.5402896
+      ],
+      [
+       1.7184,
+       42.5402183
+      ],
+      [
+       1.7182967,
+       42.5402036
+      ],
+      [
+       1.7181167,
+       42.5401668
+      ],
+      [
+       1.7179433,
+       42.5401275
+      ],
+      [
+       1.71783,
+       42.5401692
+      ],
+      [
+       1.7178167,
+       42.5402699
+      ],
+      [
+       1.71786,
+       42.5403534
+      ],
+      [
+       1.7179733,
+       42.5404296
+      ],
+      [
+       1.71811,
+       42.5405278
+      ],
+      [
+       1.7182133,
+       42.5406776
+      ],
+      [
+       1.71827,
+       42.5407931
+      ],
+      [
+       1.7182867,
+       42.5409502
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "expo_iluminacion",
+    "name": "Zona iluminación (sáb. noche)",
+    "type": "expo-sub",
+    "color": "#ffd6e7",
+    "description": "Los coches se juzgan con las luces encendidas el sábado de 20:30 a 22:30.",
+    "icon": "luz"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1.7183167,
+       42.5409159
+      ],
+      [
+       1.7185,
+       42.5409773
+      ],
+      [
+       1.7186333,
+       42.5407685
+      ],
+      [
+       1.71875,
+       42.540572
+      ],
+      [
+       1.7185,
+       42.5405229
+      ],
+      [
+       1.7183167,
+       42.5406457
+      ],
+      [
+       1.7183167,
+       42.5409159
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "expo_jueces",
+    "name": "Zona de jueces",
+    "type": "expo-sub",
+    "color": "#ffd6e7",
+    "description": "Pasillo de jueces: exterior, interior, motor y car audio. Cada expositor debe estar junto a su coche en su franja.",
+    "icon": "jueces"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1.7180667,
+       42.5404983
+      ],
+      [
+       1.7185,
+       42.5405106
+      ],
+      [
+       1.7188167,
+       42.5405106
+      ],
+      [
+       1.71885,
+       42.540351
+      ],
+      [
+       1.7187,
+       42.5403264
+      ],
+      [
+       1.7184,
+       42.5402282
+      ],
+      [
+       1.7181,
+       42.5401913
+      ],
+      [
+       1.7179167,
+       42.540265
+      ],
+      [
+       1.7180667,
+       42.5404983
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "expo_audio",
+    "name": "Car audio SPL",
+    "type": "expo-sub",
+    "color": "#ffd6e7",
+    "description": "Zona de mediciones de car audio (SPL), alejada del resto para controlar el ruido.",
+    "icon": "audio"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1.71785,
+       42.5403264
+      ],
+      [
+       1.7179833,
+       42.5404001
+      ],
+      [
+       1.7181,
+       42.5403264
+      ],
+      [
+       1.7180667,
+       42.5402036
+      ],
+      [
+       1.7179333,
+       42.5401545
+      ],
+      [
+       1.7178333,
+       42.5401913
+      ],
+      [
+       1.71785,
+       42.5403264
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "escenario",
+    "name": "Escenario principal",
+    "type": "escenario",
+    "color": "#ff8a1f",
+    "description": "Escenario principal con cartel de artistas y DJs, música todo el día sábado y domingo.",
+    "icon": "musica"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1.7189833,
+       42.5398475
+      ],
+      [
+       1.7193833,
+       42.5398843
+      ],
+      [
+       1.71945,
+       42.5397247
+      ],
+      [
+       1.7190167,
+       42.5396878
+      ],
+      [
+       1.7189833,
+       42.5398475
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "publico_escenario",
+    "name": "Zona de público",
+    "type": "escenario",
+    "color": "#ff8a1f",
+    "description": "Explanada frente al escenario para el público general.",
+    "icon": "publico"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1.7186333,
+       42.5396019
+      ],
+      [
+       1.7195167,
+       42.5396387
+      ],
+      [
+       1.71955,
+       42.5394422
+      ],
+      [
+       1.7193333,
+       42.5392703
+      ],
+      [
+       1.7188333,
+       42.5393317
+      ],
+      [
+       1.7185667,
+       42.5394668
+      ],
+      [
+       1.7186333,
+       42.5396019
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "food",
+    "name": "Comida y bebida",
+    "type": "escenario",
+    "color": "#ff8a1f",
+    "description": "Food trucks, barra de bebidas y mesas altas.",
+    "icon": "comida"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1.71835,
+       42.5392949
+      ],
+      [
+       1.7188,
+       42.5393194
+      ],
+      [
+       1.7188833,
+       42.5391598
+      ],
+      [
+       1.7184333,
+       42.539123
+      ],
+      [
+       1.71835,
+       42.5392949
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "vip_escenario",
+    "name": "VIP · vista al escenario",
+    "type": "vip",
+    "color": "#f5c542",
+    "description": "Zona VIP con vista directa al escenario: acceso reservado, barra propia y welcome pack.",
+    "icon": "vip"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1.71855,
+       42.5398229
+      ],
+      [
+       1.71895,
+       42.5398475
+      ],
+      [
+       1.719,
+       42.5396633
+      ],
+      [
+       1.7186167,
+       42.5396264
+      ],
+      [
+       1.71855,
+       42.5398229
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "vip_terraza",
+    "name": "VIP · terraza sobre el circuito",
+    "type": "vip",
+    "color": "#f5c542",
+    "description": "Terraza VIP elevada junto al circuito con vistas a la recta y a las curvas.",
+    "icon": "vip"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1.7204833,
+       42.5396878
+      ],
+      [
+       1.7210333,
+       42.5397124
+      ],
+      [
+       1.7210667,
+       42.5393808
+      ],
+      [
+       1.72055,
+       42.539344
+      ],
+      [
+       1.7204833,
+       42.5396878
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sin_uso",
+    "name": "Zona cerrada · sin uso",
+    "type": "sin_uso",
+    "color": "#9aa0a6",
+    "description": "Área no utilizada durante el festival.",
+    "icon": "cerrado"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1.7235,
+       42.5402282
+      ],
+      [
+       1.7235333,
+       42.5404247
+      ],
+      [
+       1.7236667,
+       42.5405597
+      ],
+      [
+       1.7240333,
+       42.540572
+      ],
+      [
+       1.7241667,
+       42.5405229
+      ],
+      [
+       1.7241,
+       42.5403264
+      ],
+      [
+       1.7238333,
+       42.5402036
+      ],
+      [
+       1.7236,
+       42.5401668
+      ],
+      [
+       1.7235,
+       42.5402282
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "parking_publico",
+    "name": "Parking público (arcén CG-2)",
+    "type": "parking",
+    "color": "#ffffff",
+    "description": "Arcén habilitado de la CG-2 en dirección al Port d'Envalira (como en eventos anteriores del circuito); resto de aparcamiento en Pas de la Casa con lanzadera.",
+    "icon": "parking"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1.7187596,
+       42.5411499
+      ],
+      [
+       1.7187622,
+       42.5411458
+      ],
+      [
+       1.7189107,
+       42.5409513
+      ],
+      [
+       1.7191429,
+       42.5405113
+      ],
+      [
+       1.7192237,
+       42.5405345
+      ],
+      [
+       1.7189904,
+       42.5409765
+      ],
+      [
+       1.7189878,
+       42.5409806
+      ],
+      [
+       1.7188393,
+       42.5411751
+      ],
+      [
+       1.7187237,
+       42.5413941
+      ],
+      [
+       1.7186429,
+       42.5413709
+      ],
+      [
+       1.7187596,
+       42.5411499
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "entrada_publico",
+    "name": "Entrada público · Taquillas",
+    "type": "acceso",
+    "color": "#ff8a1f",
+    "description": "Control de pulseras y taquillas (General 10 €, VIP 100 €).",
+    "icon": "entrada"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7190167,
+     42.5400194
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "acceso_expositores",
+    "name": "Acceso expositores (vie 27, 16:00)",
+    "type": "acceso",
+    "color": "#e0457b",
+    "description": "Entrada de vehículos de exposición. Recepción desde el viernes 27 de agosto a las 16:00; welcome pack y pase de piloto y copiloto.",
+    "icon": "expositores"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7186667,
+     42.5409895
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "acceso_pilotos",
+    "name": "Acceso Track Day",
+    "type": "acceso",
+    "color": "#22d3ee",
+    "description": "Acceso de pilotos de Track Day al paddock, con verificaciones técnicas.",
+    "icon": "pilotos"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7224667,
+     42.5399703
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "info",
+    "name": "Punto de información",
+    "type": "servicio",
+    "color": "#ffffff",
+    "description": "Información, objetos perdidos y consulta del estado de las solicitudes.",
+    "icon": "info"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7192333,
+     42.5399531
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "shuttle",
+    "name": "Parada lanzadera Pas de la Casa",
+    "type": "servicio",
+    "color": "#ffffff",
+    "description": "Lanzadera gratuita desde Pas de la Casa (a unos 3 km).",
+    "icon": "lanzadera"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7195167,
+     42.5401054
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wc_expo",
+    "name": "Aseos Expo",
+    "type": "servicio",
+    "color": "#ffffff",
+    "description": "Aseos portátiles de la zona Expo.",
+    "icon": "aseos"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7185833,
+     42.5404369
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wc_escenario",
+    "name": "Aseos Escenario",
+    "type": "servicio",
+    "color": "#ffffff",
+    "description": "Aseos portátiles junto al escenario.",
+    "icon": "aseos"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7194333,
+     42.5394668
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wc_paddock",
+    "name": "Aseos Paddock",
+    "type": "servicio",
+    "color": "#ffffff",
+    "description": "Aseos del paddock de Track Day.",
+    "icon": "aseos"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.723,
+     42.5397615
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "aid_escenario",
+    "name": "Primeros auxilios",
+    "type": "servicio",
+    "color": "#ffffff",
+    "description": "Puesto sanitario principal con ambulancia.",
+    "icon": "primeros_auxilios"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7192,
+     42.5396387
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "aid_circuito",
+    "name": "Primeros auxilios · Pista",
+    "type": "servicio",
+    "color": "#ffffff",
+    "description": "Puesto sanitario de pista junto a race control.",
+    "icon": "primeros_auxilios"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7205,
+     42.5385335
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "welcome",
+    "name": "Welcome Center · Glassbar (existente)",
+    "type": "existente",
+    "color": "#ffffff",
+    "description": "Edificio existente del circuito: Welcome Center y restaurante Glassbar (ubicación aproximada).",
+    "icon": "welcome"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7204,
+     42.5403264
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "race_control",
+    "name": "Race Control",
+    "type": "trackday",
+    "color": "#22d3ee",
+    "description": "Control de carrera y cronometraje.",
+    "icon": "race_control"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7204,
+     42.5380423
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ruta_peatonal",
+    "name": "Ruta peatonal entre zonas",
+    "type": "ruta",
+    "color": "#ffffff",
+    "description": "Itinerario a pie entre Expo, Escenario, terraza VIP y paddock.",
+    "icon": "ruta"
+   },
+   "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       1.7184667,
+       42.5405229
+      ],
+      [
+       1.7186333,
+       42.5403264
+      ],
+      [
+       1.7188333,
+       42.5401545
+      ],
+      [
+       1.7190167,
+       42.5400194
+      ],
+      [
+       1.7191,
+       42.5398598
+      ],
+      [
+       1.7191333,
+       42.5396387
+      ]
+     ],
+     [
+      [
+       1.7190167,
+       42.5400194
+      ],
+      [
+       1.7194333,
+       42.540044
+      ],
+      [
+       1.7198333,
+       42.5400194
+      ],
+      [
+       1.7202667,
+       42.5399335
+      ],
+      [
+       1.7206333,
+       42.5396878
+      ],
+      [
+       1.7208,
+       42.5393686
+      ],
+      [
+       1.7213333,
+       42.539344
+      ],
+      [
+       1.722,
+       42.5395896
+      ],
+      [
+       1.7224667,
+       42.5397124
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}
