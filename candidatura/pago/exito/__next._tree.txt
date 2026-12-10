@@ -1,0 +1,7 @@
+:HL["/nolove-cars-festival/_next/static/chunks/1l5eeaw6cv_lk.css","style"]
+:HC["/",""]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":"exito","h":96,"c":"$Q4"}]]
+2:[["children",{"s":"pago","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"candidatura","h":96,"c":"$Q2"}]]
+0:{"b":"Fm46F9oCFLqV2SE8Ph8wE","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

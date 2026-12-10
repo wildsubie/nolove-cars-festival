@@ -1,0 +1,27 @@
+1:"$Sreact.fragment"
+2:"/nolove-cars-festival/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/nolove-cars-festival/_next/static/chunks/12ktbjbv7vjvd.js"
+6:"/nolove-cars-festival/_next/static/chunks/3vz0gns-iaidg.js"
+7:I[93963,["$2","$5","$6"],"Header"]
+8:I[54231,["$2","$5","$6"],"Footer"]
+c:I[51090,["$2","$5","$6"],"StatusLookup"]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+16:I[68027,["$2"],"default",1]
+:HL["/nolove-cars-festival/_next/static/chunks/1l5eeaw6cv_lk.css","style"]
+:HC["/",""]
+a:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","$L7",null,{}],["$","main",null,{"id":"contenido","className":"min-h-[70svh] pt-24","children":["$","$Lc",null,{}]}],["$","$L8",null,{}]],[["$","script","script-0",{"src":"/nolove-cars-festival/_next/static/chunks/12ktbjbv7vjvd.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/nolove-cars-festival/_next/static/chunks/3vz0gns-iaidg.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":"estado","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Qb"}]]
+0:{"P":null,"c":["","estado",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/nolove-cars-festival/_next/static/chunks/1l5eeaw6cv_lk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/nolove-cars-festival/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"es","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L7",null,{}],["$","main",null,{"id":"contenido","className":"min-h-[70svh] pt-24","children":["$","div",null,{"className":"mx-auto max-w-3xl px-5 py-20","children":[["$","p",null,{"className":"font-mono text-[11px] uppercase tracking-[0.22em] text-sand","children":"404"}],["$","h1",null,{"className":"mt-3","children":["$","span",null,{"className":"inline-flex flex-col font-display uppercase leading-[0.8] tracking-[0.03em] text-paper text-7xl ","children":[["$","span",null,{"className":"whitespace-nowrap","children":[["$","span","0",{"children":"N"}],["$","span","1",{"className":"text-brand","children":"O"}],["$","span","2",{"children":" "}],["$","span","3",{"children":"L"}],["$","span","4",{"className":"text-brand","children":"O"}],["$","span","5",{"children":"V"}],["$","span","6",{"children":"E"}]]}],["$","span",null,{"className":"mt-[0.35em] font-mono text-[0.16em] font-medium tracking-[0.46em] text-sand","children":"Cars Festival"}]]}]}],["$","p",null,{"className":"mt-4 text-mist","children":"Esta página no está en el recinto."}],["$","a",null,{"href":"/nolove-cars-festival/","className":"mt-6 inline-flex bg-brand px-5 py-3 text-sm font-semibold text-white","children":"Volver al festival"}]]}]}],["$","$L8",null,{}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/nolove-cars-festival/_next/static/chunks/1l5eeaw6cv_lk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"Fm46F9oCFLqV2SE8Ph8wE"}
+a:C
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+17:I[27201,["$2"],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"Estado de la candidatura · NO LOVE Cars Festival"}],["$","meta","1",{"name":"description","content":"Respeto. Mucho show. Organiza Evolon."}],["$","meta","2",{"name":"application-name","content":"NO LOVE Cars Festival"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","link","4",{"rel":"icon","href":"/nolove-cars-festival/icon.png?icon.1zn-apjotixu9.png","sizes":"512x512","type":"image/png"}],["$","link","5",{"rel":"apple-touch-icon","href":"/nolove-cars-festival/apple-icon.png?apple-icon.1zn-apjotixu9.png","sizes":"512x512","type":"image/png"}],["$","$L17","6",{}]]
